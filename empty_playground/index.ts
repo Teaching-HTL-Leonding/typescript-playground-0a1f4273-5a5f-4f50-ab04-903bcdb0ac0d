@@ -13,6 +13,9 @@ function setup() {
     textAlign(CENTER, CENTER)
 }
 
+
+let currentPlayer: string = "🎄";
+
 function mouseClicked() {
     const isLeft: boolean = mouseX < width / 3;
     const isRight: boolean = mouseX > width * 2 / 3;
@@ -22,27 +25,33 @@ function mouseClicked() {
 
     if (isLeft) {
         if (isTop) {
-            text("🎄", 0, 0, width / 3, height / 3);
+            text(currentPlayer, 0, 0, width / 3, height / 3);
         } else if (isBottom) {
-            text("🎄", 0, height * 2 / 3, width / 3, height / 3);
+            text(currentPlayer, 0, height * 2 / 3, width / 3, height / 3);
         } else {
-            text("🎄", 0, height / 3, width / 3, height / 3);
+            text(currentPlayer, 0, height / 3, width / 3, height / 3);
         }
     } else if (isRight) {
         if (isTop) {
-            text("🎄", width * 2 / 3, 0, width / 3, height / 3);
+            text(currentPlayer, width * 2 / 3, 0, width / 3, height / 3);
         } else if (isBottom) {
-            text("🎄", width * 2 / 3, height * 2 / 3, width / 3, height / 3);
+            text(currentPlayer, width * 2 / 3, height * 2 / 3, width / 3, height / 3);
         } else {
-            text("🎄", width * 2 / 3, height / 3, width / 3, height / 3);
+            text(currentPlayer, width * 2 / 3, height / 3, width / 3, height / 3);
         }
     } else {
         if (isTop) {
-            text("🎄", width / 3, 0, width / 3, height / 3);
+            text(currentPlayer, width / 3, 0, width / 3, height / 3);
         } else if (isBottom) {
-            text("🎄", width / 3, height * 2 / 3, width / 3, height / 3);
+            text(currentPlayer, width / 3, height * 2 / 3, width / 3, height / 3);
         } else {
-            text("🎄", width / 3, height / 3, width / 3, height / 3);
+            text(currentPlayer, width / 3, height / 3, width / 3, height / 3);
         }
+    }
+
+    if (currentPlayer === "🎄") {
+        currentPlayer = "🧑‍🎄";
+    } else {
+        currentPlayer = "🎄"
     }
 }
