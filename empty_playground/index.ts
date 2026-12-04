@@ -22,15 +22,14 @@ let centerTop: string = "";
 let rightTop: string = "";
 
 //Mitte
-let leftCenter: string = "";
-let centerCenter: string = "";
-let rightCenter: string = ""
+let leftMiddle: string = "";
+let centerMiddle: string = "";
+let rightMiddle: string = ""
 
 //Unten
 let leftBottom: string = "";
 let centerBottom: string = "";
 let rightBottom: string = "";
-
 
 function mouseClicked() {
     const isLeft: boolean = mouseX < width / 3;
@@ -39,21 +38,26 @@ function mouseClicked() {
     const isTop: boolean = mouseY < height / 3;
     const isBottom: boolean = mouseY > height * 2 / 3;
 
+    let somethingHasChanged: boolean = false;
+
     if (isLeft) {
         if (isTop) {
             if (leftTop === "") {
                 text(currentPlayer, 0, 0, width / 3, height / 3);
                 leftTop = currentPlayer;
+                somethingHasChanged = true;
             }
         } else if (isBottom) {
             if (leftBottom === "") {
                 text(currentPlayer, 0, height * 2 / 3, width / 3, height / 3);
                 leftBottom = currentPlayer;
+                somethingHasChanged = true;
             }
         } else {
-            if (leftCenter === "") {
+            if (leftMiddle === "") {
                 text(currentPlayer, 0, height / 3, width / 3, height / 3);
-                leftCenter = currentPlayer;
+                leftMiddle = currentPlayer;
+                somethingHasChanged = true;
             }
         }
     } else if (isRight) {
@@ -61,16 +65,19 @@ function mouseClicked() {
             if (rightTop === "") {
                 text(currentPlayer, width * 2 / 3, 0, width / 3, height / 3);
                 rightTop = currentPlayer;
+                somethingHasChanged = true;
             }
         } else if (isBottom) {
             if (rightBottom === "") {
                 text(currentPlayer, width * 2 / 3, height * 2 / 3, width / 3, height / 3);
                 rightBottom = currentPlayer;
+                somethingHasChanged = true;
             }
         } else {
-            if (rightCenter === "") {
+            if (rightMiddle === "") {
                 text(currentPlayer, width * 2 / 3, height / 3, width / 3, height / 3);
-                rightCenter = currentPlayer;
+                rightMiddle = currentPlayer;
+                somethingHasChanged = true;
             }
         }
     } else {
@@ -78,23 +85,28 @@ function mouseClicked() {
             if (centerTop === "") {
                 text(currentPlayer, width / 3, 0, width / 3, height / 3);
                 centerTop = currentPlayer;
+                somethingHasChanged = true;
             }
         } else if (isBottom) {
             if (centerBottom === "") {
                 text(currentPlayer, width / 3, height * 2 / 3, width / 3, height / 3);
                 centerBottom = currentPlayer;
+                somethingHasChanged = true;
             }
         } else {
-            if (centerCenter === "") {
+            if (centerMiddle === "") {
                 text(currentPlayer, width / 3, height / 3, width / 3, height / 3);
-                centerCenter = currentPlayer;
+                centerMiddle = currentPlayer;
+                somethingHasChanged = true;
             }
         }
     }
 
-    if (currentPlayer === "🎄") {
-        currentPlayer = "🧑‍🎄";
-    } else {
-        currentPlayer = "🎄"
+    if (somethingHasChanged) {
+       if (currentPlayer === "🎄") {
+            currentPlayer = "🧑‍🎄";
+        } else {
+            currentPlayer = "🎄"
+        }
     }
 }
