@@ -15,17 +15,21 @@ function setup() {
 
 
 let currentPlayer: string = "🎄";
+
+//Oben
 let leftTop: string = "";
 let centerTop: string = "";
 let rightTop: string = "";
- 
- let leftCenter: string = "";
- let centerCenter: string = "";
- let rightCenter: string = ""
-   
-    let leftBottom: string = "";
-    let centerBottom: string = "";
-    let rightBottom: string = "";
+
+//Mitte
+let leftCenter: string = "";
+let centerCenter: string = "";
+let rightCenter: string = ""
+
+//Unten
+let leftBottom: string = "";
+let centerBottom: string = "";
+let rightBottom: string = "";
 
 
 function mouseClicked() {
@@ -37,7 +41,7 @@ function mouseClicked() {
 
     if (isLeft) {
         if (isTop) {
-            if (leftTop ==="") {
+            if (leftTop === "") {
                 text(currentPlayer, 0, 0, width / 3, height / 3);
                 leftTop = currentPlayer;
             }
@@ -47,42 +51,43 @@ function mouseClicked() {
                 leftBottom = currentPlayer;
             }
         } else {
-            if (leftCenter ==="") {
+            if (leftCenter === "") {
                 text(currentPlayer, 0, height / 3, width / 3, height / 3);
                 leftCenter = currentPlayer;
             }
         }
     } else if (isRight) {
         if (isTop) {
-            if (rightTop ==="") {
+            if (rightTop === "") {
                 text(currentPlayer, width * 2 / 3, 0, width / 3, height / 3);
-                rightTop  = currentPlayer;
+                rightTop = currentPlayer;
             }
         } else if (isBottom) {
-            if (rightBottom ==="") {
+            if (rightBottom === "") {
                 text(currentPlayer, width * 2 / 3, height * 2 / 3, width / 3, height / 3);
-                rightBottom  = currentPlayer;
+                rightBottom = currentPlayer;
             }
         } else {
-            if (rightCenter ==="") {
+            if (rightCenter === "") {
                 text(currentPlayer, width * 2 / 3, height / 3, width / 3, height / 3);
-                rightCenter  = currentPlayer;
+                rightCenter = currentPlayer;
             }
+        }
     } else {
         if (isTop) {
-            if (centerTop ==="") {
-            text(currentPlayer, width / 3, 0, width / 3, height / 3);
-            centerTop  = currentPlayer;
+            if (centerTop === "") {
+                text(currentPlayer, width / 3, 0, width / 3, height / 3);
+                centerTop = currentPlayer;
             }
         } else if (isBottom) {
-            if (centerBottom ==="") {
-            text(currentPlayer, width / 3, height * 2 / 3, width / 3, height / 3);
-            centerBottom  = currentPlayer;
+            if (centerBottom === "") {
+                text(currentPlayer, width / 3, height * 2 / 3, width / 3, height / 3);
+                centerBottom = currentPlayer;
             }
         } else {
-            if (centerCenter ==="") {
-            text(currentPlayer, width / 3, height / 3, width / 3, height / 3);
-            centerCenter = currentPlayer;
+            if (centerCenter === "") {
+                text(currentPlayer, width / 3, height / 3, width / 3, height / 3);
+                centerCenter = currentPlayer;
             }
         }
     }
