@@ -1,6 +1,5 @@
 let player1: string = "";
 let player2: string = "";
-const didntChoose: string = "Kind 1 ist dran";
 
 function setup() {
     createCanvas(360, 120);
