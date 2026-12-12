@@ -17,9 +17,9 @@ function setup() {
     rect(0, height * 2 / 3, width, height / 3);
 
     textSize(40);
-    text("🪨", width / 6, height / 2);
-    text("✂️", width / 2, height / 2);
-    text("📄", width - (width / 6), height / 2);
+    text("🪨", width / 6, height / 3);
+    text("✂️", width / 2, height / 3);
+    text("📄", width - (width / 6), height / 3);
 
     textStyle(BOLD);
     textSize(20);
